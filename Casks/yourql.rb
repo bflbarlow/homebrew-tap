@@ -7,7 +7,7 @@ cask "yourql" do
   desc "Natural-language database queries"
   homepage "https://github.com/bflbarlow/YourQL"
 
-  depends_on macos: ">= :big_sur"
+  depends_on macos: :big_sur
 
   app "YourQL.app"
 end
